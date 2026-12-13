@@ -1,0 +1,16 @@
+# Render Blueprint: deploys the FastAPI backend from backend/Dockerfile on the free plan.
+# In Render: New + > Blueprint > select this repository.
+services:
+  - type: web
+    name: shasthyadrishti-api
+    runtime: docker
+    plan: free
+    dockerContext: ./backend
+    dockerfilePath: ./backend/Dockerfile
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: DATABASE_URL      # Neon (or any Postgres) connection string; set it in the Render dashboard
+        sync: false
+      - key: SD_SECURE_COOKIE
+        value: "1"

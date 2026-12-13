@@ -1,0 +1,5 @@
+model,n,background,max_additivity_error
+diabetic_detailed,64,24,1.6653345369377348e-16
+diabetic_quick,64,24,1.1102230246251565e-16
+hypertensive_detailed,64,24,4.440892098500626e-16
+hypertensive_quick,64,24,3.3306690738754696e-16

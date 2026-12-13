@@ -1,0 +1,5 @@
+model,method
+diabetic_quick,original
+diabetic_detailed,original
+hypertensive_quick,original
+hypertensive_detailed,isotonic
